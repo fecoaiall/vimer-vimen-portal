@@ -1,24 +1,43 @@
 {
 "f": {
 "0576548155bc72d2": "834b2b33996ac8f0",
+"0807f46c46e4c2e9": "325dbd929340ef6c",
+"1714c5d8f7643d58": "80c3b068d915d551",
 "241ebb98394c1bcb": "3664fdaf7889608e",
+"31fe937ad0764e16": "7f12dc555947ff7a",
 "35320dc498fde8cb": "0ef28a297797cc9f",
+"387e5b34c9b935e4": "f36c2d04b4f5eda4",
 "3c98e982b4a48084": "ea0bb3a96ab91ec1",
 "535b54571765241a": "ca5d0592b8179ed8",
+"63b54ad021a3d5eb": "699f9abe6e408184",
+"689fd35db7175529": "d394582139084dab",
+"6e21ca4e621a0c0b": "da3f3b6205d5f71f",
 "798aabc8d6ad45ac": "a7677698fad4e67b",
 "79c09fa565c02d0b": "914436d96e4adc83",
 "7eae159c1120f85c": "aa1d481f5a0ad5ef",
 "9c94a1986f72ecee": "721844ae91f0da84",
 "9ce826ef10cc2e7c": "82007191b5e2769e",
+"9d987ddd6f4af3a5": "fda0c29651fac253",
+"a015301812700783": "98608c3e81748f03",
+"aacb05020fbf3cad": "4d7aaa681a6bc4b1",
 "b30d0bcffebe9bfc": "c9e3afa749e078eb",
 "b47079dcb4fdada2": "92edf696e41fa062",
+"c03aecc868b1dcc8": "ec2d386330f5bd85",
 "c8f7abee3c366ed3": "02c966fc1ac0185b",
+"ca8c63cbab60f32c": "1f49a5d0d91067ff",
 "d258a9c85c575a36": "9dcb53b35e97c7f1",
 "d2662ea0c762faac": "cbdc782e56a9644b",
-"db79d31b002a19ff": "bd774f58bb4f00a5"
+"db79d31b002a19ff": "bd774f58bb4f00a5",
+"de7e208cde768177": "f4c57e155bc154ae",
+"f56d4d1ea5b82aa8": "386810548280f62e"
 },
 "kulcs": "eb3bc0acc661",
 "naplo": [
+{
+"e": "uj",
+"i": "2026-12-24T20:26Z",
+"t": "02"
+},
 {
 "e": "uj",
 "i": "2026-12-24T20:26Z",
